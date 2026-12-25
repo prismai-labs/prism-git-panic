@@ -1,6 +1,9 @@
-![Prism Git Panic — a Prism Labs developer tool for local Git recovery.](assets/banner.svg)
-
 # Prism Git Panic
+
+<p align="center">
+  <img src="docs/branding/hero-dark.svg#gh-dark-mode-only" alt="Prism Git Panic — Inspect the local Git reflog." width="100%">
+  <img src="docs/branding/hero-light.svg#gh-light-mode-only" alt="Prism Git Panic — Inspect the local Git reflog." width="100%">
+</p>
 
 **`git-panic` is a read-only-first Git recovery CLI written in Rust.**
 
@@ -15,6 +18,8 @@ Part of the Prism Labs developer-tools collection. Find commits that remain avai
 [Quick start](#quick-start) · [Installation](#installation) · [Commands](#commands) · [Safety](#safety-contract) · [Architecture](#architecture) · [User guide](docs/guide.md) · [Contributing](CONTRIBUTING.md)
 
 > **Important:** `git-panic` can preserve commits that are still available locally. It cannot recover edits Git never stored, expired reflog entries, or pruned objects. It is not an automatic undo button or a backup tool.
+
+[Installation](#installation) · [Quick start](#quick-start) · [Commands](#commands) · [Artwork](docs/branding/README.md)
 
 ## Safety contract
 
@@ -265,3 +270,4 @@ Bug reports, documentation improvements, tests, and focused pull requests are we
 [MIT](LICENSE). The original author and copyright attribution in the license are retained.
 
 Third-party dependencies retain their own licenses and notices.
+
