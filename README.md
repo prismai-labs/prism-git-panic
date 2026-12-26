@@ -1,24 +1,18 @@
-![Prism Git Panic — a Prism Labs developer tool for local Git recovery.](assets/banner.svg)
+![Prism Git Panic — local Git recovery](assets/banner.svg)
 
 # Prism Git Panic
 
-**`git-panic` is a read-only-first Git recovery CLI written in Rust.**
+**Inspect a local Git reflog and preview a recovery branch before creating it.** `git-panic` is a Rust command-line tool for commits that are still available in the repository where you run it.
 
-Part of the Prism Labs developer-tools collection. Find commits that remain available in your local HEAD reflog, inspect them, preview a recovery branch, and create that branch only when you explicitly pass `--create`.
+[Quick start](#quick-start) · [Installation](#installation) · [User guide](docs/guide.md) · [Commands](#commands) · [Contribute](CONTRIBUTING.md) · [Safety contract](#safety-contract) · [Architecture](#architecture)
 
-**Find the commit. Preserve it. Decide what happens next.**
+## When to use it
 
-[![Build](https://github.com/prismai-labs/prism-git-panic/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/prismai-labs/prism-git-panic/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-9B5CFF.svg)](LICENSE)
-[![Rust](https://img.shields.io/badge/Rust-1.88%2B-176BFF.svg)](Cargo.toml)
+After a reset or rebase, a commit may no longer be on your current branch. Search the local HEAD reflog, review the full commit SHA and preview an unused branch name. Creating the branch requires an explicit `--create` option.
 
-[Quick start](#quick-start) · [Installation](#installation) · [Commands](#commands) · [Safety](#safety-contract) · [Architecture](#architecture) · [User guide](docs/guide.md) · [Contributing](CONTRIBUTING.md)
+For a first attempt, follow the [disposable practice exercise](docs/guide.md#practice-without-risking-your-project). Reflogs are local and may expire, so another clone may not contain the same entries.
 
-> **Important:** `git-panic` can preserve commits that are still available locally. It cannot recover edits Git never stored, expired reflog entries, or pruned objects. It is not an automatic undo button or a backup tool.
-
-## First recovery walkthrough
-
-Start with the [user guide](docs/guide.md) for a search and preview walkthrough. Review the full commit SHA before choosing whether to create a branch. The [Quick start](#quick-start) covers installation and first use.
+[![Recovery workflow](assets/readme/workflow.svg)](docs/guide.md)
 
 ## Safety contract
 
