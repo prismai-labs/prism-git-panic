@@ -16,6 +16,10 @@ Part of the Prism Labs developer-tools collection. Find commits that remain avai
 
 > **Important:** `git-panic` can preserve commits that are still available locally. It cannot recover edits Git never stored, expired reflog entries, or pruned objects. It is not an automatic undo button or a backup tool.
 
+## First recovery walkthrough
+
+Start with the [user guide](docs/guide.md) for a search and preview walkthrough. Review the full commit SHA before choosing whether to create a branch. The [Quick start](#quick-start) covers installation and first use.
+
 ## Safety contract
 
 | Action | Effect |
